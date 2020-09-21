@@ -1,6 +1,6 @@
 # Settings.yml
 ```yml
-Prefix: '&9SuperAuthÂ»&r'
+Prefix: '&9SuperAuth»&r'
 Language: en_US
 UpdateChecker: true
 MySQL:
